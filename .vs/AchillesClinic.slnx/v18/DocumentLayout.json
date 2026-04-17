@@ -1,0 +1,255 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\CodeProjects\\Labs-Z\\AchillesClinic\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6D57CBA2-6380-4A30-A93A-B20CB6FCE115}|AchillesClinic.csproj|d:\\codeprojects\\labs-z\\achillesclinic\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D57CBA2-6380-4A30-A93A-B20CB6FCE115}|AchillesClinic.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D57CBA2-6380-4A30-A93A-B20CB6FCE115}|AchillesClinic.csproj|d:\\codeprojects\\labs-z\\achillesclinic\\patientsform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D57CBA2-6380-4A30-A93A-B20CB6FCE115}|AchillesClinic.csproj|solutionrelative:patientsform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D57CBA2-6380-4A30-A93A-B20CB6FCE115}|AchillesClinic.csproj|d:\\codeprojects\\labs-z\\achillesclinic\\patientsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D57CBA2-6380-4A30-A93A-B20CB6FCE115}|AchillesClinic.csproj|solutionrelative:patientsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D57CBA2-6380-4A30-A93A-B20CB6FCE115}|AchillesClinic.csproj|d:\\codeprojects\\labs-z\\achillesclinic\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D57CBA2-6380-4A30-A93A-B20CB6FCE115}|AchillesClinic.csproj|solutionrelative:mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D57CBA2-6380-4A30-A93A-B20CB6FCE115}|AchillesClinic.csproj|d:\\codeprojects\\labs-z\\achillesclinic\\mainform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D57CBA2-6380-4A30-A93A-B20CB6FCE115}|AchillesClinic.csproj|solutionrelative:mainform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D57CBA2-6380-4A30-A93A-B20CB6FCE115}|AchillesClinic.csproj|d:\\codeprojects\\labs-z\\achillesclinic\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D57CBA2-6380-4A30-A93A-B20CB6FCE115}|AchillesClinic.csproj|solutionrelative:loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D57CBA2-6380-4A30-A93A-B20CB6FCE115}|AchillesClinic.csproj|d:\\codeprojects\\labs-z\\achillesclinic\\loginform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D57CBA2-6380-4A30-A93A-B20CB6FCE115}|AchillesClinic.csproj|solutionrelative:loginform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D57CBA2-6380-4A30-A93A-B20CB6FCE115}|AchillesClinic.csproj|d:\\codeprojects\\labs-z\\achillesclinic\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{6D57CBA2-6380-4A30-A93A-B20CB6FCE115}|AchillesClinic.csproj|solutionrelative:loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D57CBA2-6380-4A30-A93A-B20CB6FCE115}|AchillesClinic.csproj|d:\\codeprojects\\labs-z\\achillesclinic\\patientsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{6D57CBA2-6380-4A30-A93A-B20CB6FCE115}|AchillesClinic.csproj|solutionrelative:patientsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D57CBA2-6380-4A30-A93A-B20CB6FCE115}|AchillesClinic.csproj|d:\\codeprojects\\labs-z\\achillesclinic\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{6D57CBA2-6380-4A30-A93A-B20CB6FCE115}|AchillesClinic.csproj|solutionrelative:mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D57CBA2-6380-4A30-A93A-B20CB6FCE115}|AchillesClinic.csproj|d:\\codeprojects\\labs-z\\achillesclinic\\passwordhasher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D57CBA2-6380-4A30-A93A-B20CB6FCE115}|AchillesClinic.csproj|solutionrelative:passwordhasher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D57CBA2-6380-4A30-A93A-B20CB6FCE115}|AchillesClinic.csproj|d:\\codeprojects\\labs-z\\achillesclinic\\appsession.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D57CBA2-6380-4A30-A93A-B20CB6FCE115}|AchillesClinic.csproj|solutionrelative:appsession.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D57CBA2-6380-4A30-A93A-B20CB6FCE115}|AchillesClinic.csproj|d:\\codeprojects\\labs-z\\achillesclinic\\dbconnection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D57CBA2-6380-4A30-A93A-B20CB6FCE115}|AchillesClinic.csproj|solutionrelative:dbconnection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D57CBA2-6380-4A30-A93A-B20CB6FCE115}|AchillesClinic.csproj|d:\\codeprojects\\labs-z\\achillesclinic\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{6D57CBA2-6380-4A30-A93A-B20CB6FCE115}|AchillesClinic.csproj|solutionrelative:app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PatientsForm.Designer.cs",
+              "DocumentMoniker": "D:\\CodeProjects\\Labs-Z\\AchillesClinic\\PatientsForm.Designer.cs",
+              "RelativeDocumentMoniker": "PatientsForm.Designer.cs",
+              "ToolTip": "D:\\CodeProjects\\Labs-Z\\AchillesClinic\\PatientsForm.Designer.cs",
+              "RelativeToolTip": "PatientsForm.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T22:22:06.499Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MainForm.Designer.cs",
+              "DocumentMoniker": "D:\\CodeProjects\\Labs-Z\\AchillesClinic\\MainForm.Designer.cs",
+              "RelativeDocumentMoniker": "MainForm.Designer.cs",
+              "ToolTip": "D:\\CodeProjects\\Labs-Z\\AchillesClinic\\MainForm.Designer.cs",
+              "RelativeToolTip": "MainForm.Designer.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAswEEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T22:21:51.888Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "LoginForm.Designer.cs",
+              "DocumentMoniker": "D:\\CodeProjects\\Labs-Z\\AchillesClinic\\LoginForm.Designer.cs",
+              "RelativeDocumentMoniker": "LoginForm.Designer.cs",
+              "ToolTip": "D:\\CodeProjects\\Labs-Z\\AchillesClinic\\LoginForm.Designer.cs",
+              "RelativeToolTip": "LoginForm.Designer.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAswEYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T22:18:08.559Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\CodeProjects\\Labs-Z\\AchillesClinic\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\CodeProjects\\Labs-Z\\AchillesClinic\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAgAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T22:17:27.553Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PatientsForm.cs",
+              "DocumentMoniker": "D:\\CodeProjects\\Labs-Z\\AchillesClinic\\PatientsForm.cs",
+              "RelativeDocumentMoniker": "PatientsForm.cs",
+              "ToolTip": "D:\\CodeProjects\\Labs-Z\\AchillesClinic\\PatientsForm.cs",
+              "RelativeToolTip": "PatientsForm.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAADwv2YAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T22:17:09.635Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "PatientsForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "D:\\CodeProjects\\Labs-Z\\AchillesClinic\\PatientsForm.cs",
+              "RelativeDocumentMoniker": "PatientsForm.cs",
+              "ToolTip": "D:\\CodeProjects\\Labs-Z\\AchillesClinic\\PatientsForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "PatientsForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T22:17:04.208Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MainForm.cs",
+              "DocumentMoniker": "D:\\CodeProjects\\Labs-Z\\AchillesClinic\\MainForm.cs",
+              "RelativeDocumentMoniker": "MainForm.cs",
+              "ToolTip": "D:\\CodeProjects\\Labs-Z\\AchillesClinic\\MainForm.cs",
+              "RelativeToolTip": "MainForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T22:16:45.053Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "MainForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "D:\\CodeProjects\\Labs-Z\\AchillesClinic\\MainForm.cs",
+              "RelativeDocumentMoniker": "MainForm.cs",
+              "ToolTip": "D:\\CodeProjects\\Labs-Z\\AchillesClinic\\MainForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "MainForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T22:16:40.384Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "LoginForm.cs",
+              "DocumentMoniker": "D:\\CodeProjects\\Labs-Z\\AchillesClinic\\LoginForm.cs",
+              "RelativeDocumentMoniker": "LoginForm.cs",
+              "ToolTip": "D:\\CodeProjects\\Labs-Z\\AchillesClinic\\LoginForm.cs",
+              "RelativeToolTip": "LoginForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAkwDAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T22:16:20.625Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "LoginForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "D:\\CodeProjects\\Labs-Z\\AchillesClinic\\LoginForm.cs",
+              "RelativeDocumentMoniker": "LoginForm.cs",
+              "ToolTip": "D:\\CodeProjects\\Labs-Z\\AchillesClinic\\LoginForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "LoginForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T22:16:09.7Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "PasswordHasher.cs",
+              "DocumentMoniker": "D:\\CodeProjects\\Labs-Z\\AchillesClinic\\PasswordHasher.cs",
+              "RelativeDocumentMoniker": "PasswordHasher.cs",
+              "ToolTip": "D:\\CodeProjects\\Labs-Z\\AchillesClinic\\PasswordHasher.cs",
+              "RelativeToolTip": "PasswordHasher.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T22:14:54.898Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AppSession.cs",
+              "DocumentMoniker": "D:\\CodeProjects\\Labs-Z\\AchillesClinic\\AppSession.cs",
+              "RelativeDocumentMoniker": "AppSession.cs",
+              "ToolTip": "D:\\CodeProjects\\Labs-Z\\AchillesClinic\\AppSession.cs",
+              "RelativeToolTip": "AppSession.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T22:14:37.465Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "DBConnection.cs",
+              "DocumentMoniker": "D:\\CodeProjects\\Labs-Z\\AchillesClinic\\DBConnection.cs",
+              "RelativeDocumentMoniker": "DBConnection.cs",
+              "ToolTip": "D:\\CodeProjects\\Labs-Z\\AchillesClinic\\DBConnection.cs",
+              "RelativeToolTip": "DBConnection.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T22:14:15.42Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "App.config",
+              "DocumentMoniker": "D:\\CodeProjects\\Labs-Z\\AchillesClinic\\App.config",
+              "RelativeDocumentMoniker": "App.config",
+              "ToolTip": "D:\\CodeProjects\\Labs-Z\\AchillesClinic\\App.config",
+              "RelativeToolTip": "App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-04-17T22:13:32.188Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
